@@ -1,0 +1,9 @@
+fastapi
+uvicorn[standard]
+httpx
+gymnasium
+numpy
+torch
+PyYAML
+matplotlib
+pytest

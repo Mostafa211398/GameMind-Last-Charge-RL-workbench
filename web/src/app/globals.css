@@ -1,0 +1,303 @@
+@import "tailwindcss";
+
+/* ============================================================================
+   GAMEMIND // FIELD MANUAL & INDUSTRIAL BLUEPRINT DESIGN SYSTEM
+   Day Shift (Default): Warm archival drafting paper (#EDE6D6) + Carbon ink
+   Night Shift: Warm charcoal graphite (#141311) + Bone ink
+   One signature accent: International Safety Orange (#FF4F1A)
+   ============================================================================ */
+
+:root,
+[data-theme="day"] {
+  --paper: #ede6d6;
+  --surface: #f7f2e7;
+  --surface-recessed: #e2dac6;
+  --surface-hover: #eae2d0;
+  --ink: #161513;
+  --ink-secondary: #433f37;
+  --ink-muted: #706a5e;
+  --rule-hairline: #c9bfa9;
+  --rule-strong: #161513;
+  --grid-line: rgba(22, 21, 19, 0.065);
+  --grid-major: rgba(22, 21, 19, 0.12);
+
+  /* Functional Engineering Inks */
+  --safety-orange: #ff4f1a;
+  --safety-orange-hover: #e53e0c;
+  --safety-orange-tint: rgba(255, 79, 26, 0.12);
+  --signal-brass: #d49400;
+  --signal-brass-tint: rgba(212, 148, 0, 0.15);
+  --cobalt: #1d4ed8;
+  --cobalt-tint: rgba(29, 78, 216, 0.12);
+  --forest: #15803d;
+  --forest-tint: rgba(21, 128, 61, 0.12);
+  --crimson: #c81e1e;
+  --crimson-tint: rgba(200, 30, 30, 0.12);
+
+  /* Schematic Board Tokens */
+  --tile-a: #f3ede0;
+  --tile-b: #ebe3d2;
+  --wall-bg: #262420;
+  --wall-hatch: #575248;
+  --unseen-bg: #ddd5c2;
+  --unseen-hatch: #9e9583;
+  --impossible-bg: #cfc6b2;
+  --drone-body: #161513;
+  --drone-inner: #f7f2e7;
+  --hard-shadow: 3px 3px 0px #161513;
+  --hard-shadow-sm: 2px 2px 0px #161513;
+  --chart-grid: #cfc6b2;
+  --chart-axis: #524d43;
+}
+
+[data-theme="night"] {
+  --paper: #141311;
+  --surface: #1d1b18;
+  --surface-recessed: #272420;
+  --surface-hover: #2e2a25;
+  --ink: #ede6d6;
+  --ink-secondary: #c2b9a7;
+  --ink-muted: #8c8475;
+  --rule-hairline: #38342d;
+  --rule-strong: #ede6d6;
+  --grid-line: rgba(237, 230, 214, 0.045);
+  --grid-major: rgba(237, 230, 214, 0.09);
+
+  --safety-orange: #ff5b28;
+  --safety-orange-hover: #ff7145;
+  --safety-orange-tint: rgba(255, 91, 40, 0.16);
+  --signal-brass: #f2be22;
+  --signal-brass-tint: rgba(242, 190, 34, 0.16);
+  --cobalt: #60a5fa;
+  --cobalt-tint: rgba(96, 165, 250, 0.16);
+  --forest: #4ade80;
+  --forest-tint: rgba(74, 222, 128, 0.15);
+  --crimson: #f87171;
+  --crimson-tint: rgba(248, 113, 113, 0.16);
+
+  --tile-a: #201e1a;
+  --tile-b: #1a1815;
+  --wall-bg: #0c0b09;
+  --wall-hatch: #4d473d;
+  --unseen-bg: #292621;
+  --unseen-hatch: #6e675a;
+  --impossible-bg: #151412;
+  --drone-body: #ede6d6;
+  --drone-inner: #141311;
+  --hard-shadow: 3px 3px 0px #000000;
+  --hard-shadow-sm: 2px 2px 0px #000000;
+  --chart-grid: #38342d;
+  --chart-axis: #a9a08f;
+}
+
+/* High Contrast Accessibility Overrides (UC-13) */
+[data-contrast="high"][data-theme="day"] {
+  --paper: #ffffff;
+  --surface: #ffffff;
+  --surface-recessed: #f1f1f1;
+  --ink: #000000;
+  --ink-secondary: #111111;
+  --ink-muted: #222222;
+  --rule-hairline: #000000;
+  --rule-strong: #000000;
+  --safety-orange: #d93800;
+  --cobalt: #0033cc;
+  --forest: #006622;
+  --crimson: #b00000;
+  --tile-a: #ffffff;
+  --tile-b: #f2f2f2;
+}
+
+[data-contrast="high"][data-theme="night"] {
+  --paper: #000000;
+  --surface: #0a0a0a;
+  --surface-recessed: #161616;
+  --ink: #ffffff;
+  --ink-secondary: #f0f0f0;
+  --ink-muted: #d4d4d4;
+  --rule-hairline: #ffffff;
+  --rule-strong: #ffffff;
+  --safety-orange: #ff6e40;
+  --cobalt: #7dd3fc;
+  --forest: #6ee7b7;
+  --crimson: #ff8080;
+  --tile-a: #080808;
+  --tile-b: #141414;
+}
+
+[data-motion="reduced"] *,
+[data-motion="reduced"] *::before,
+[data-motion="reduced"] *::after {
+  animation-duration: 0.001ms !important;
+  animation-iteration-count: 1 !important;
+  transition-duration: 0.001ms !important;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--paper);
+  color: var(--ink);
+  font-family: "IBM Plex Sans", "Segoe UI", system-ui, sans-serif;
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+  letter-spacing: 0.03em;
+}
+
+.font-mono-tech {
+  font-family: "IBM Plex Mono", "Consolas", ui-monospace, monospace;
+}
+
+/* Technical Drafting Grid Canvas */
+.draft-grid {
+  background-color: var(--paper);
+  background-image:
+    linear-gradient(var(--grid-line) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(var(--grid-major) 1px, transparent 1px),
+    linear-gradient(90deg, var(--grid-major) 1px, transparent 1px);
+  background-size: 24px 24px, 24px 24px, 120px 120px, 120px 120px;
+}
+
+/* Field Manual Structural Plates */
+.spec-card {
+  background-color: var(--surface);
+  border: 2px solid var(--rule-strong);
+  border-radius: 2px;
+}
+
+.spec-card-hairline {
+  background-color: var(--surface);
+  border: 1.5px solid var(--rule-hairline);
+  border-radius: 2px;
+}
+
+.spec-recessed {
+  background-color: var(--surface-recessed);
+  border: 1.5px solid var(--rule-hairline);
+  border-radius: 2px;
+}
+
+/* Mechanical Hardware Buttons */
+.mech-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  border: 2px solid var(--rule-strong);
+  border-radius: 2px;
+  box-shadow: var(--hard-shadow-sm);
+  font-weight: 600;
+  transition: transform 80ms ease, box-shadow 80ms ease, background-color 120ms ease;
+  cursor: pointer;
+}
+
+.mech-btn:hover:not(:disabled) {
+  transform: translate(-1px, -1px);
+  box-shadow: var(--hard-shadow);
+}
+
+.mech-btn:active:not(:disabled),
+.mech-btn.is-pressed:not(:disabled) {
+  transform: translate(2px, 2px);
+  box-shadow: 0px 0px 0px var(--rule-strong);
+}
+
+.mech-btn:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+.mech-btn-primary {
+  background-color: var(--safety-orange);
+  color: #ffffff;
+  border-color: var(--ink);
+}
+
+.mech-btn-primary:hover:not(:disabled) {
+  background-color: var(--safety-orange-hover);
+}
+
+.mech-btn-ink {
+  background-color: var(--ink);
+  color: var(--surface);
+}
+
+.mech-btn-surface {
+  background-color: var(--surface);
+  color: var(--ink);
+}
+
+.mech-btn-surface:hover:not(:disabled) {
+  background-color: var(--surface-hover);
+}
+
+/* Schematic Hatch Patterns */
+.schematic-wall {
+  background-color: var(--wall-bg);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 5px,
+    var(--wall-hatch) 5px,
+    var(--wall-hatch) 7px
+  );
+}
+
+.schematic-unseen {
+  background-color: var(--unseen-bg);
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 5px,
+    var(--unseen-hatch) 5px,
+    var(--unseen-hatch) 7px
+  );
+}
+
+.caution-stripe {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    rgba(255, 79, 26, 0.16),
+    rgba(255, 79, 26, 0.16) 6px,
+    transparent 6px,
+    transparent 12px
+  );
+}
+
+@keyframes arc-warning {
+  0%, 100% {
+    box-shadow: inset 0 0 0 2.5px var(--safety-orange);
+  }
+  50% {
+    box-shadow: inset 0 0 0 3.5px var(--crimson), inset 0 0 14px rgba(255, 79, 26, 0.45);
+  }
+}
+
+.pulse-arc-imminent {
+  animation: arc-warning 0.85s steps(2, end) infinite;
+}
+
+/* Technical Input Styling */
+.spec-input {
+  background-color: var(--surface);
+  border: 1.5px solid var(--rule-strong);
+  border-radius: 2px;
+  color: var(--ink);
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+.spec-input:focus {
+  outline: none;
+  border-color: var(--safety-orange);
+  box-shadow: 0 0 0 2px var(--safety-orange-tint);
+}

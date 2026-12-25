@@ -1,0 +1,21 @@
+{
+  "layout_id": "relay-station",
+  "name": "S03 · Relay Station",
+  "ruleset": "station-v1",
+  "difficulty": "Standard",
+  "seed": null,
+  "generator_version": "builtin-v1",
+  "attempt_number": 0,
+  "is_fallback": false,
+  "min_turns": 14,
+  "description": "Two memory cores are stranded in a station with pulsing electrical floors. A direct route reaches the second core just as the battery dies.",
+  "rows": [
+    "...#...",
+    ".A.P.B.",
+    "#.#.#.#",
+    "S..C..E",
+    ".#...#.",
+    "...P...",
+    "..#.#.."
+  ]
+}

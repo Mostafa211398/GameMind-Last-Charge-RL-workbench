@@ -1,0 +1,36 @@
+# Python environments & caches
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Next.js / Node.js (web/)
+web/node_modules/
+web/.next/
+web/out/
+web/next-env.d.ts
+web/*.tsbuildinfo
+npm-debug.log*
+
+# Generated local runs, SQLite registry, trained checkpoints & exports
+# (Reproduce the 27-run benchmark anytime with: python -m gamemind benchmark --config configs/benchmark.yaml --workers 4)
+runs/
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log

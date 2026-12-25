@@ -1,0 +1,36 @@
+protocol_id: benchmark-station-v1
+algorithms:
+  - q_learning
+  - sarsa
+  - dqn
+seeds:
+  - 11
+  - 22
+  - 33
+maps:
+  - maps/benchmark_manifest.json
+training:
+  ruleset: station-v1
+  environment_steps: 150000
+  gamma: 0.97
+  epsilon:
+    start: 1.0
+    end: 0.05
+    linear_decay_fraction: 0.75
+  tabular:
+    alpha: 0.2
+    initial_q: 0.0
+  dqn:
+    hidden_units: [128, 128]
+    optimizer: adam
+    learning_rate: 0.0005
+    replay_capacity: 30000
+    warmup_steps: 1000
+    batch_size: 64
+    update_every_steps: 4
+    target_copy_every_steps: 1000
+    gradient_norm_limit: 10.0
+  evaluation_every_steps: 5000
+  checkpoint_every_steps: 25000
+  device: cpu
+export_dir: runs/exports/benchmark-station-v1

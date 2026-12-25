@@ -1,0 +1,140 @@
+{
+  "manifest_version": "bench-maps-v1",
+  "ruleset": "station-v1",
+  "maps": [
+    {
+      "layout_id": "relay-station",
+      "name": "S03 · Relay Station",
+      "ruleset": "station-v1",
+      "difficulty": "Standard",
+      "seed": null,
+      "generator_version": "builtin-v1",
+      "attempt_number": 0,
+      "is_fallback": false,
+      "min_turns": 14,
+      "description": "Two memory cores are stranded in a station with pulsing electrical floors. A direct route reaches the second core just as the battery dies.",
+      "content_hash": "73458f9d97dd",
+      "rows": [
+        "...#...",
+        ".A.P.B.",
+        "#.#.#.#",
+        "S..C..E",
+        ".#...#.",
+        "...P...",
+        "..#.#.."
+      ]
+    },
+    {
+      "layout_id": "training-s101-555e6edf",
+      "name": "S01 · Starter Deck",
+      "ruleset": "station-v1",
+      "difficulty": "Training",
+      "seed": 101,
+      "generator_version": "gen-v1",
+      "attempt_number": 3,
+      "is_fallback": false,
+      "min_turns": 10,
+      "description": "Validated Training map (seed 101, attempt 3, min turns 10).",
+      "content_hash": "555e6edf1b87",
+      "rows": [
+        ".P.....",
+        ".C.....",
+        ".#.....",
+        "S..#..E",
+        "..B....",
+        ".#A....",
+        "...#..."
+      ]
+    },
+    {
+      "layout_id": "standard-s202-d80ccd95",
+      "name": "S02 · Split Corridor",
+      "ruleset": "station-v1",
+      "difficulty": "Standard",
+      "seed": 202,
+      "generator_version": "gen-v1",
+      "attempt_number": 1,
+      "is_fallback": false,
+      "min_turns": 12,
+      "description": "Validated Standard map (seed 202, attempt 1, min turns 12).",
+      "content_hash": "d80ccd95a024",
+      "rows": [
+        ".....#.",
+        ".##....",
+        "...#...",
+        "S.#.A.E",
+        "....C..",
+        ".....P#",
+        ".B....."
+      ]
+    }
+  ],
+  "optional_expert_map": {
+    "layout_id": "expert-s303-69a7680e",
+    "name": "S06 · Vault Gauntlet",
+    "ruleset": "station-v1",
+    "difficulty": "Expert",
+    "seed": 303,
+    "generator_version": "gen-v1",
+    "attempt_number": 34,
+    "is_fallback": false,
+    "min_turns": 20,
+    "description": "Validated Expert map (seed 303, attempt 34, min turns 20).",
+    "content_hash": "69a7680e5afb",
+    "rows": [
+      "......#",
+      "A.##..C",
+      ".P#.P#P",
+      "S.#.#.E",
+      "...B...",
+      ".......",
+      "..#...."
+    ]
+  },
+  "development_maps": [
+    {
+      "layout_id": "training-s901-5723a147",
+      "name": "Dev 01 · Open Bay",
+      "ruleset": "station-v1",
+      "difficulty": "Training",
+      "seed": 901,
+      "generator_version": "gen-v1",
+      "attempt_number": 4,
+      "is_fallback": false,
+      "min_turns": 10,
+      "description": "Validated Training map (seed 901, attempt 4, min turns 10).",
+      "content_hash": "5723a14788fb",
+      "rows": [
+        ".......",
+        ".......",
+        ".#....#",
+        "S#...AE",
+        "...C..B",
+        ".......",
+        "......."
+      ]
+    },
+    {
+      "layout_id": "standard-s902-e95265e1",
+      "name": "Dev 02 · Crossfire Wing",
+      "ruleset": "station-v1",
+      "difficulty": "Standard",
+      "seed": 902,
+      "generator_version": "gen-v1",
+      "attempt_number": 6,
+      "is_fallback": false,
+      "min_turns": 14,
+      "description": "Validated Standard map (seed 902, attempt 6, min turns 14).",
+      "content_hash": "e95265e1f470",
+      "rows": [
+        ".#C#...",
+        "......B",
+        "..P....",
+        "S.....E",
+        ".....#A",
+        "....#P.",
+        "..##..."
+      ]
+    }
+  ]
+}
